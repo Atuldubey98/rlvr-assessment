@@ -1,0 +1,13 @@
+.env
+kaggle.json
+.kaggle/
+external/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.ckpt
+*.safetensors
+*.bin
+results/training/checkpoint_*/tokenizer.json

@@ -1,0 +1,57 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B",
+  "config": {
+    "dtype": "float16",
+    "attn_implementation": "sdpa",
+    "batch_size": 16,
+    "max_new_tokens": 1024,
+    "math500_temperature": 0.0,
+    "amc23_temperature": 0.6,
+    "amc23_num_samples": 8,
+    "eos_ids": [
+      151643,
+      151645
+    ]
+  },
+  "gpu": "Tesla T4",
+  "math500": {
+    "count": 500,
+    "accuracy": 33.4,
+    "correct_count": 167,
+    "boxed_rate": 54.8,
+    "format_fail_count": 226,
+    "reasoning_fail_count": 107,
+    "avg_token_len": 769.2,
+    "hit_max_tokens_rate": 44.6,
+    "avg_reflection_total": 0.33,
+    "reflection_keyword_totals": {
+      "wait": 0,
+      "recheck": 2,
+      "verify": 80,
+      "check": 83,
+      "alternatively": 0
+    },
+    "elapsed_sec": 1951.33
+  },
+  "amc23": {
+    "num_problems": 40,
+    "num_samples_per_problem": 8,
+    "total_generations": 320,
+    "avg_at_k": 25.62,
+    "pass_at_k": 67.5,
+    "boxed_rate": 63.44,
+    "format_fail_count": 117,
+    "reasoning_fail_count": 121,
+    "avg_token_len": 794.92,
+    "hit_max_tokens_rate": 41.88,
+    "avg_reflection_total": 0.519,
+    "reflection_keyword_totals": {
+      "wait": 0,
+      "recheck": 9,
+      "verify": 58,
+      "check": 98,
+      "alternatively": 1
+    },
+    "elapsed_sec": 1162.68
+  }
+}

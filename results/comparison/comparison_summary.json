@@ -1,0 +1,148 @@
+{
+  "config": {
+    "dtype": "float16",
+    "attn_implementation": "sdpa",
+    "batch_size": 32,
+    "max_new_tokens": 1024,
+    "math500_temperature": 0.0,
+    "amc23_temperature": 0.6,
+    "amc23_num_samples": 8,
+    "sympy_timeout_sec": 2,
+    "length_sorted_batching": true
+  },
+  "gpu": "Tesla T4",
+  "models": {
+    "oneshot_pi1": {
+      "model": "Qwen/Qwen2.5-Math-1.5B",
+      "adapter": "/kaggle/input/notebooks/atuldubey017/rlvr-02-train-oneshot-grpo/checkpoint_oneshot_pi1",
+      "math500": {
+        "count": 500,
+        "accuracy": 46.6,
+        "correct_count": 233,
+        "boxed_rate": 72.4,
+        "format_fail_count": 138,
+        "reasoning_fail_count": 129,
+        "avg_token_len": 678.4,
+        "hit_max_tokens_rate": 29.8,
+        "avg_reflection_total": 0.394,
+        "reflection_keyword_totals": {
+          "wait": 0,
+          "recheck": 1,
+          "verify": 100,
+          "check": 96,
+          "alternatively": 0
+        },
+        "elapsed_sec": 1336.21
+      },
+      "amc23": {
+        "num_problems": 40,
+        "num_samples_per_problem": 8,
+        "total_generations": 320,
+        "avg_at_k": 35.62,
+        "pass_at_k": 72.5,
+        "boxed_rate": 69.38,
+        "format_fail_count": 98,
+        "reasoning_fail_count": 108,
+        "avg_token_len": 784.52,
+        "hit_max_tokens_rate": 37.81,
+        "avg_reflection_total": 0.65,
+        "reflection_keyword_totals": {
+          "wait": 0,
+          "recheck": 7,
+          "verify": 78,
+          "check": 122,
+          "alternatively": 1
+        },
+        "elapsed_sec": 906.38
+      }
+    },
+    "format_only": {
+      "model": "Qwen/Qwen2.5-Math-1.5B",
+      "adapter": "/kaggle/input/notebooks/atuldubey017/rlvr-03-train-format-only/checkpoint_format_only",
+      "math500": {
+        "count": 500,
+        "accuracy": 33.8,
+        "correct_count": 169,
+        "boxed_rate": 57.4,
+        "format_fail_count": 213,
+        "reasoning_fail_count": 118,
+        "avg_token_len": 751.06,
+        "hit_max_tokens_rate": 41.6,
+        "avg_reflection_total": 0.348,
+        "reflection_keyword_totals": {
+          "wait": 0,
+          "recheck": 2,
+          "verify": 87,
+          "check": 85,
+          "alternatively": 0
+        },
+        "elapsed_sec": 1337.11
+      },
+      "amc23": {
+        "num_problems": 40,
+        "num_samples_per_problem": 8,
+        "total_generations": 320,
+        "avg_at_k": 24.06,
+        "pass_at_k": 62.5,
+        "boxed_rate": 61.56,
+        "format_fail_count": 123,
+        "reasoning_fail_count": 120,
+        "avg_token_len": 815.43,
+        "hit_max_tokens_rate": 43.44,
+        "avg_reflection_total": 0.497,
+        "reflection_keyword_totals": {
+          "wait": 0,
+          "recheck": 13,
+          "verify": 58,
+          "check": 88,
+          "alternatively": 0
+        },
+        "elapsed_sec": 907.03
+      }
+    },
+    "author_hf_pi1": {
+      "model": "ypwang61/One-Shot-RLVR-Qwen2.5-Math-1.5B-pi1",
+      "adapter": null,
+      "math500": {
+        "count": 500,
+        "accuracy": 69.4,
+        "correct_count": 347,
+        "boxed_rate": 88.4,
+        "format_fail_count": 58,
+        "reasoning_fail_count": 95,
+        "avg_token_len": 613.87,
+        "hit_max_tokens_rate": 13.8,
+        "avg_reflection_total": 0.738,
+        "reflection_keyword_totals": {
+          "wait": 0,
+          "recheck": 3,
+          "verify": 248,
+          "check": 118,
+          "alternatively": 0
+        },
+        "elapsed_sec": 1317.68
+      },
+      "amc23": {
+        "num_problems": 40,
+        "num_samples_per_problem": 8,
+        "total_generations": 320,
+        "avg_at_k": 43.12,
+        "pass_at_k": 80.0,
+        "boxed_rate": 78.12,
+        "format_fail_count": 70,
+        "reasoning_fail_count": 112,
+        "avg_token_len": 786.09,
+        "hit_max_tokens_rate": 28.75,
+        "avg_reflection_total": 0.812,
+        "reflection_keyword_totals": {
+          "wait": 0,
+          "recheck": 4,
+          "verify": 121,
+          "check": 135,
+          "alternatively": 0
+        },
+        "elapsed_sec": 907.32
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model_id": "Qwen/Qwen2.5-Math-1.5B",
+  "trl_version": "1.20.0",
+  "task": "oneshot_rlvr_pi1",
+  "prompt": "The pressure \\( P \\) exerted by wind on a sail varies jointly as the area \\( A \\) of the sail and the cube of the wind's velocity \\( V \\). When the velocity is \\( 8 \\) miles per hour, the pressure on a sail of \\( 2 \\) square feet is \\( 4 \\) pounds. Find the wind velocity when the pressure on \\( 4 \\) square feet of sail is \\( 32 \\) pounds. Let's think step by step and output the final answer within \\boxed{}.",
+  "ground_truth": "12.8",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "grpo_config": {
+    "output_dir": "/kaggle/working/tmp_oneshot_runs",
+    "max_steps": 100,
+    "learning_rate": 2e-05,
+    "lr_scheduler_type": "constant",
+    "per_device_train_batch_size": 4,
+    "gradient_accumulation_steps": 2,
+    "num_generations": 4,
+    "max_completion_length": 1024,
+    "temperature": 0.6,
+    "beta": 0.001,
+    "entropy_coef": 0.001,
+    "fp16": true,
+    "bf16": false,
+    "gradient_checkpointing": true,
+    "max_grad_norm": 1.0,
+    "optim": "adamw_torch",
+    "logging_steps": 1,
+    "save_strategy": "steps",
+    "save_steps": 50,
+    "save_total_limit": 2,
+    "report_to": "none",
+    "seed": 42,
+    "remove_unused_columns": false,
+    "use_vllm": false,
+    "log_completions": false
+  },
+  "dropped_grpo_keys": [
+    "max_prompt_length"
+  ]
+}

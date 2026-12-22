@@ -1,0 +1,10 @@
+# Tested on Kaggle Tesla T4 (Python 3.13, preinstalled torch==2.11.0+cu130)
+# Note: uninstall preinstalled torchao==0.10.0 before importing peft:
+#   pip uninstall -y torchao
+transformers
+trl>=0.16.0
+peft>=0.12.0
+accelerate>=0.34.0
+datasets>=2.20.0
+sympy
+latex2sympy2

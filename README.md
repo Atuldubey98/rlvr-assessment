@@ -57,7 +57,7 @@ rlvr-assessment/
 git clone https://github.com/ypwang61/One-Shot-RLVR.git external/One-Shot-RLVR
 python3 -m venv .venv
 source .venv/bin/activate
-pip install matplotlib
+pip install -r requirements.txt
 ```
 
 ### 2. Run the 4 Kaggle GPU Jobs
